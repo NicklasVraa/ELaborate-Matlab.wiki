@@ -11,14 +11,6 @@ Create a circuit-object from your netlist like this:
 myCircuit = Circuit('path-to-file.txt'); % or just netlist string.
 ```
 
-The results can be accessed through the properties of the circuit-object.
-
-```matlab
-myCircuit.equations
-myCircuit.symbolic_node_voltages
-%...
-```
-
 **What does it give in return?**  
 ELABorate create a *circuit-object*. This object can be transmuted, analyzed and its behaviour visualized.
 Here is an overview of the most basic functionality, but for a full run-down, see the features-page.
@@ -27,6 +19,13 @@ The static class, `ELAB`, contain all the tools, you need to understand your cir
 
 ```matlab
 ELAB.analyze(myCircuit);
+```
+The results can be accessed through the properties of the circuit-object.
+
+```matlab
+myCircuit.equations
+myCircuit.symbolic_node_voltages
+%...
 ```
 
 **How is this program made?**  
