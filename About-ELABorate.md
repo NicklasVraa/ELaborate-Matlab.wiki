@@ -16,7 +16,7 @@ The results can be accessed through the properties of the circuit-object.
 ```matlab
 myCircuit.equations
 myCircuit.symbolic_node_voltages
-...
+%...
 ```
 
 **What does it give in return?**  
