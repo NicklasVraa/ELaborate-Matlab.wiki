@@ -1,4 +1,3 @@
-### **Project Plans**
 This is an overview of the plans for ELABorate. It is very much subject to change.
 
 **Electrical circuits:**
