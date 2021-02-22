@@ -2,7 +2,7 @@
 ELABorate is a *Circuit Analysis Tool* capable of *pure symbolic analysis*, as well as partial or complete *numerical evaluation*. Written and run in *MATLAB*. ELABorate is geared towards circuit analysis and design, but has applications for any general system analysis, such as controller design. 
 
 **How do I run it?**
-Currently, it's implemented as a *MATLAB toolbox*, intended to be used with Matlab live scripts. You just download and double-click the toolbox to install it. It may require that you move it up the list of your path in MATLAB.
+Currently, it's implemented as a *MATLAB toolbox*, intended to be used with Matlab live scripts. You just download and double-click the toolbox to install it. It may require that you move it up the list of your path in MATLAB. If anything else is required, MATLAB will notify you.
 
 **What does it need?**  
 ELABorate only needs a circuit *netlist* in the form of a text file or a string. 
