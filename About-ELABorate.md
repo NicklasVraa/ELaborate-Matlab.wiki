@@ -12,7 +12,14 @@ myCircuit = Circuit('path-to-file.txt'); % or just netlist string.
 ```
 
 **What does it give in return?**  
-ELABorate create a *circuit-object*. This object can be transmuted, analyzed and its behaviour visualized. 
+ELABorate create a *circuit-object*. This object can be transmuted, analyzed and its behaviour visualized.
+Here is an overview of the most basic functionality, but for a full run-down, see the features-page.
+
+The static class, `ELAB`, contain all the tools, you need to understand your circuit. For example: to symbolically analyze the circuit - in other words - finding circuit equations, node voltages, branch currents, element voltages and element currents, you write the following.
+
+```matlab
+ELAB.analyze(myCircuit);
+```
 
 **How is this program made?**  
 The program is implemented in an object-oriented fashion for modularity and extendability, and it should therefore be easy for other users to extend its functionality.
