@@ -5,7 +5,7 @@ ELABorate is a *Circuit Analysis Tool* capable of *pure symbolic analysis*, as w
 ELABorate only needs a circuit *netlist* in the form of a text file or a string. 
 Read up on [netlists](https://www.cpp.edu/~prnelson/courses/ece220/220-spice-notes.pdf), if in doubt. 
 The netlist used here are "spice-like". See [examples](https://github.com/NicklasVraa/ELABorate/tree/master/Examples/Circuits) of valid netlists.
-Create a circuit-object from your netlist like so:
+Create a circuit-object from your netlist like this:
 
 ```matlab
 myCircuit = Circuit('path-to-file.txt'); % or just netlist string.
