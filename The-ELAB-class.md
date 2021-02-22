@@ -1,12 +1,10 @@
-## **1. Classes**
-In this section, the classes comprising the ELABorate program, is presented.
 
-### **1.1. `ELAB`**
+### **`ELAB`**
 This class inherits all functionality from the classes `Analyzer`, `Transmuter` and `Visualizer`, which all contain exclusively static methods and each having only the methods, which fit under their respective names. 'ELAB' and 'Circuit' are the *only* classes, the user have to deal with.
 
 ---
 
-#### **1.1.1. `Transmuter`**
+#### **`Transmuter`**
 A collection of functions, specifically for safely altering the circuit object or even converting the circuit to another form.
 - `simplify()` \
   Combines parallel and series elements, adds them to the circuit object, then removes the old elements, thereby reducing the number of elements comprising the circuit.
@@ -16,7 +14,7 @@ A collection of functions, specifically for safely altering the circuit object o
 
 ---
 
-#### **1.1.2. `Analyzer`**
+#### **`Analyzer`**
 A collection of functions designed to facilitate symbolic and numerical analysis of a given circuit object.
 - `analyze(circuit, signal_type)` \
   Defines a system of equations, which describes the circuit, using *Modified Nodal Analysis*. The result of solving the system, is a list of node voltages and source currents. Once run, this function updates the given `circuit` object with the discovered information. The `signal_type` is either 'AC' or 'DC'.
@@ -29,7 +27,7 @@ A collection of functions designed to facilitate symbolic and numerical analysis
 
 ---
 
-#### **1.1.3. `Visualizer`**
+#### **`Visualizer`**
 A collection of visualization- and graphing-functionality, specifically designed to further the user's understanding of a given circuit object.
 - `response()` \
   Plots circuit step-response, if the numerical transfer function has been found, and saves graph-data to the circuit object.
@@ -42,35 +40,3 @@ A collection of visualization- and graphing-functionality, specifically designed
 
 - `nyquist()` \
   Nyquist-plots the circuit transfer function, if the numerical transfer function has been found. It also saves graph-data to the circuit object.
-
----
-
-### **1.2. `Circuit`**
-The class modelling a circuit. The circuit-object contains the circuit's properties, like arrays of circuit elements, arranged by type.
-- `get_netlist()` \
-  Returns string representation of the circuit-object.
-
-- `status()` \
-  Prints the status of the circuit object.
-
----
-
-### **1.3. `Element`**
-This is the base class for all circuit elements. It's the class on top of which, all other circuit elements classes, are built. Whatever the element class contains, is inherited by specific circuit elements classes. The user does not ever have to deal with the 'Element' class or any of its subclasses, if you construct circuits through the 'Circuit' class.
-
-It contains only abstract functions and basic properties. It inherits from 'handle' and 'mixin.heterogeneous', which makes it possible for subclasses to share array structures.
-
-- `Indep_S` \
-  Basis for all independent sources: `Indep_VS` and `Indep_IS`.
-
-- `Passive` \
-  Basis for all passive elements: `Resistor`, `Inductor` and `Capacitor`.
-
-- `Dep_S` \
-  Basis for all dependent/controlled sources: `VCVS`, `VCCS`, `CCVS`, and `CCCS`.
-
-- `Transistor` \
-  Basis for all transistor variations: `BJT` and `MOSFET`.
-
-- `Amplifier` \
-  Basis for all amplifier elements: `Ideal_OpAmp`.
