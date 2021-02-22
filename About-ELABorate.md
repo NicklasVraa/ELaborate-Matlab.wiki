@@ -32,4 +32,4 @@ myCircuit.symbolic_node_voltages
 ```
 
 **How is this program made?**  
-The program is implemented in an object-oriented fashion for modularity and extendability, and it should therefore be easy for other users to extend its functionality. It utilizes MATLAB's Symbolic toolbox and Control Systems toolbox.
+The core of the program is the [MNA-algorithm](https://en.wikipedia.org/wiki/Modified_nodal_analysis). The program is implemented in an object-oriented fashion for modularity and extendability, and it should therefore be easy for other users to extend its functionality. It utilizes MATLAB's Symbolic toolbox and Control Systems toolbox.
