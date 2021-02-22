@@ -2,10 +2,10 @@
 ELABorate is a **Circuit Analysis Tool** capable of **pure symbolic analysis**, as well as partial or complete **numerical evaluation**. Written and run in **MATLAB**. ELABorate is geared towards circuit analysis and design, but has applications for any general system analysis, such as controller design. 
 
 ### What does it need?
-ELABorate only needs a circuit **netlist** to create a **circuit-object**. This object can be transmuted, analyzed and its behaviour visualized. 
+ELABorate only needs a circuit **netlist** in the form of a text file or a string.
 
-### What does it give?
-
+### What does it give in return?
+ELABorate create a **circuit-object**. This object can be transmuted, analyzed and its behaviour visualized. 
 
 ### How is this program made?
 The program is implemented in an object-oriented fashion for modularity and extendability, and it should therefore be easy for other users to extend its functionality.
