@@ -13,8 +13,6 @@ This is an overview of the plans for ELABorate. It is very much subject to chang
 - Extracting netlist from image, using computer vision.
 
 **Control Systems:**
-- Get characteristic equation from transfer function.
-- Routh's stability criterion array.
 - Routh's array examination.
 - Classify system (order, type)
 - Nyquist rate.
