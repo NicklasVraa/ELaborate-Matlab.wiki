@@ -1,5 +1,6 @@
 This overview is split into features that only apply to electrical circuits, and features pertaining to system design and analysis in general.
 
+### Electrical
 **For circuits containing...**
 - Independent and/or dependent voltage/current sources.
 - Resistors, capacitors and inductors.
@@ -26,11 +27,15 @@ This overview is split into features that only apply to electrical circuits, and
   - Bode diagram (amplitude and phase).
   - Nyquist diagram.
 
+### System design
 **For any system, the program...**
 - Can create a system object from...
   - Differential equations and initial conditions.
   - Transfer function expression.
   - State-space.
+- Can access the stability of the system, using...
+  - A symbolic Routh-Hurwitz array.
+  - Pole-zero diagrams.
 
 When you have a system object, MATLAB is capable of handling the analysis. 
 I plan to extend and abstract this functionality in the future.
