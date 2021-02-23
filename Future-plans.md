@@ -1,4 +1,8 @@
 This is an overview of the plans for ELABorate. It is very much subject to change.
+**Structural**
+- Move future plans to the 'Projects' tab of GitHub.
+- Define a 'System' superclass.
+- Have the 'Circuit' class be a direct subclass of 'System'.
 
 **Electrical circuits:**
 - Add option for string-input instead of file-input to `Circuit()`.
