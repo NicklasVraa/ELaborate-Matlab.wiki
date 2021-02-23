@@ -5,7 +5,7 @@ This is an overview of the plans for ELABorate. It is very much subject to chang
 - Define a 'System' superclass.
 - Have the 'Circuit' class be a direct subclass of 'System'.
 
-**Electrical circuits:**
+**Electrical circuits**
 - Add option for string-input instead of file-input to `Circuit()`.
 - Supporting non-linear elements. **(WIP)**
 - Built-in validation/debugging of netlist input.
@@ -17,7 +17,7 @@ This is an overview of the plans for ELABorate. It is very much subject to chang
 - Drawing circuits from netlists.
 - Extracting netlist from image, using computer vision.
 
-**Control Systems:**
+**Control Systems**
 - Routh's array examination.
 - Classify system (order, type)
 - Nyquist rate.
