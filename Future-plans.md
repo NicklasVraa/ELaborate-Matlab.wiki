@@ -1,4 +1,5 @@
 This is an overview of the plans for ELABorate. It is very much subject to change.
+
 **Structural**
 - Move future plans to the 'Projects' tab of GitHub.
 - Define a 'System' superclass.
