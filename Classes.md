@@ -1,3 +1,11 @@
+### **`Circuit`**
+The class modelling a circuit. The circuit-object contains the circuit's properties, like arrays of circuit elements, arranged by type.
+- `get_netlist()` \
+  Returns string representation of the circuit-object.
+
+- `status()` \
+  Prints the status of the circuit object.
+
 
 ### **`ELAB`**
 This class inherits all functionality from the classes `Analyzer`, `Transmuter` and `Visualizer`, which all contain exclusively static methods and each having only the methods, which fit under their respective names. 'ELAB' and 'Circuit' are the *only* classes, the user have to deal with.
